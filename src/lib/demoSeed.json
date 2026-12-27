@@ -1,0 +1,343 @@
+{
+ "generatedFrom": "backend/crm.db (SQLite) of esraagomaa200/CRM",
+ "user": {
+  "id": 1,
+  "name": "Demo Admin",
+  "email": "demo@nexacrm.com",
+  "password_hash": "$2a$10$o201slHknB9wY/uJpHG.XeEyLzsHiyhKoKXz93SSTQlh9aYbgettS",
+  "created_at": "2026-12-25 23:52:46",
+  "birth_date": ""
+ },
+ "products": [
+  {
+   "id": 1,
+   "name": "Apple MacBook Pro 14\" M4",
+   "sku": "LPT-MBP14-M4",
+   "category": "Laptops",
+   "price": 1999.0,
+   "stock": 18,
+   "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 2,
+   "name": "Dell XPS 15 9530",
+   "sku": "LPT-DLXPS15",
+   "category": "Laptops",
+   "price": 1649.99,
+   "stock": 12,
+   "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 3,
+   "name": "Samsung Galaxy S25 Ultra",
+   "sku": "MOB-SGS25U",
+   "category": "Mobiles",
+   "price": 1299.99,
+   "stock": 34,
+   "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 4,
+   "name": "iPhone 16 Pro",
+   "sku": "MOB-IP16P",
+   "category": "Mobiles",
+   "price": 1199.0,
+   "stock": 27,
+   "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 5,
+   "name": "Sony WH-1000XM5 Headphones",
+   "sku": "AUD-SONYXM5",
+   "category": "Audio",
+   "price": 349.99,
+   "stock": 56,
+   "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 6,
+   "name": "Apple AirPods Pro 2",
+   "sku": "AUD-APP2",
+   "category": "Audio",
+   "price": 249.0,
+   "stock": 84,
+   "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 7,
+   "name": "Samsung Odyssey G9 49\" Monitor",
+   "sku": "DSP-ODYG9",
+   "category": "Displays",
+   "price": 1099.99,
+   "stock": 9,
+   "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 8,
+   "name": "LG UltraFine 27\" 4K Monitor",
+   "sku": "DSP-LG27UF",
+   "category": "Displays",
+   "price": 549.0,
+   "stock": 21,
+   "image": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 9,
+   "name": "Logitech MX Master 3S",
+   "sku": "PRF-MXM3S",
+   "category": "Peripherals",
+   "price": 99.99,
+   "stock": 120,
+   "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 10,
+   "name": "Keychron K8 Pro Keyboard",
+   "sku": "PRF-KK8P",
+   "category": "Peripherals",
+   "price": 119.0,
+   "stock": 66,
+   "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 11,
+   "name": "Samsung 990 Pro 2TB SSD",
+   "sku": "STG-990P2T",
+   "category": "Storage",
+   "price": 189.99,
+   "stock": 75,
+   "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 12,
+   "name": "SanDisk Extreme 1TB Portable SSD",
+   "sku": "STG-SDE1T",
+   "category": "Storage",
+   "price": 129.99,
+   "stock": 90,
+   "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 13,
+   "name": "Apple Watch Series 10",
+   "sku": "WER-AWS10",
+   "category": "Wearables",
+   "price": 429.0,
+   "stock": 42,
+   "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 14,
+   "name": "Anker 737 Power Bank",
+   "sku": "PWR-ANK737",
+   "category": "Power",
+   "price": 109.99,
+   "stock": 58,
+   "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 15,
+   "name": "TP-Link Deco XE75 Mesh WiFi",
+   "sku": "NET-DXE75",
+   "category": "Networking",
+   "price": 299.99,
+   "stock": 31,
+   "image": "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=150&auto=format&fit=crop&q=80"
+  },
+  {
+   "id": 16,
+   "name": "Google Nest Hub (2nd Gen)",
+   "sku": "SMH-GNH2",
+   "category": "Smart Home",
+   "price": 99.99,
+   "stock": 47,
+   "image": "https://images.unsplash.com/photo-1512446816042-444d641267d4?w=150&auto=format&fit=crop&q=80"
+  }
+ ],
+ "customers": [
+  {
+   "id": 1,
+   "name": "Marisol Vega",
+   "email": "marisol.vega@email.com",
+   "segment": "vip",
+   "location": "Austin, TX",
+   "orders_count": 18,
+   "ltv": 4820.5,
+   "last_order": "Aug 28, 2026",
+   "joined": "Jan 14, 2024"
+  },
+  {
+   "id": 2,
+   "name": "Theo Nakamura",
+   "email": "theo.nakamura@email.com",
+   "segment": "regular",
+   "location": "Portland, OR",
+   "orders_count": 5,
+   "ltv": 1240.0,
+   "last_order": "Sep 1, 2026",
+   "joined": "Mar 3, 2025"
+  },
+  {
+   "id": 3,
+   "name": "Priya Sharma",
+   "email": "priya.sharma@email.com",
+   "segment": "new",
+   "location": "Seattle, WA",
+   "orders_count": 1,
+   "ltv": 429.5,
+   "last_order": "Sep 2, 2026",
+   "joined": "Aug 30, 2026"
+  },
+  {
+   "id": 4,
+   "name": "Rafael Okafor",
+   "email": "rafael.okafor@email.com",
+   "segment": "at-risk",
+   "location": "Chicago, IL",
+   "orders_count": 4,
+   "ltv": 892.0,
+   "last_order": "Aug 30, 2026",
+   "joined": "Jul 22, 2024"
+  },
+  {
+   "id": 5,
+   "name": "Sienna Holbrook",
+   "email": "sienna.holbrook@email.com",
+   "segment": "vip",
+   "location": "Denver, CO",
+   "orders_count": 24,
+   "ltv": 6102.75,
+   "last_order": "Aug 25, 2026",
+   "joined": "Oct 5, 2023"
+  },
+  {
+   "id": 6,
+   "name": "Leon Marchetti",
+   "email": "leon.marchetti@email.com",
+   "segment": "regular",
+   "location": "Miami, FL",
+   "orders_count": 7,
+   "ltv": 1890.0,
+   "last_order": "Sep 1, 2026",
+   "joined": "Feb 18, 2025"
+  },
+  {
+   "id": 7,
+   "name": "Anika Brennan",
+   "email": "anika.brennan@email.com",
+   "segment": "at-risk",
+   "location": "Boston, MA",
+   "orders_count": 9,
+   "ltv": 2100.0,
+   "last_order": "Jun 14, 2026",
+   "joined": "Apr 1, 2024"
+  },
+  {
+   "id": 8,
+   "name": "Darius Wren",
+   "email": "darius.wren@email.com",
+   "segment": "new",
+   "location": "Atlanta, GA",
+   "orders_count": 1,
+   "ltv": 179.99,
+   "last_order": "Aug 31, 2026",
+   "joined": "Aug 31, 2026"
+  },
+  {
+   "id": 9,
+   "name": "Layla Hassan",
+   "email": "layla.hassan@email.com",
+   "segment": "vip",
+   "location": "Cairo, EG",
+   "orders_count": 11,
+   "ltv": 3560.0,
+   "last_order": "Sep 10, 2026",
+   "joined": "May 20, 2024"
+  },
+  {
+   "id": 10,
+   "name": "Omar El-Sayed",
+   "email": "omar.elsayed@email.com",
+   "segment": "new",
+   "location": "Giza, EG",
+   "orders_count": 2,
+   "ltv": 349.99,
+   "last_order": "Sep 12, 2026",
+   "joined": "Sep 5, 2026"
+  }
+ ],
+ "orders": [
+  {
+   "id": "#ORD-101",
+   "customer": "Marisol Vega",
+   "product": "Apple MacBook Pro 14\" M4",
+   "price": 1999.0,
+   "status": "Delivered",
+   "channel": "Direct",
+   "created_at": "2026-03-14 12:00:00"
+  },
+  {
+   "id": "#ORD-102",
+   "customer": "Theo Nakamura",
+   "product": "Samsung Galaxy S25 Ultra",
+   "price": 1299.99,
+   "status": "Processing",
+   "channel": "Organic Search",
+   "created_at": "2026-04-09 12:00:00"
+  },
+  {
+   "id": "#ORD-103",
+   "customer": "Priya Sharma",
+   "product": "Apple AirPods Pro 2",
+   "price": 249.0,
+   "status": "Delivered",
+   "channel": "Direct",
+   "created_at": "2026-05-21 12:00:00"
+  },
+  {
+   "id": "#ORD-104",
+   "customer": "Rafael Okafor",
+   "product": "Keychron K8 Pro Keyboard",
+   "price": 119.0,
+   "status": "Cancelled",
+   "channel": "Social Media",
+   "created_at": "2026-06-05 12:00:00"
+  },
+  {
+   "id": "#ORD-105",
+   "customer": "Sienna Holbrook",
+   "product": "LG UltraFine 27\" 4K Monitor",
+   "price": 549.0,
+   "status": "Delivered",
+   "channel": "Organic Search",
+   "created_at": "2026-07-18 12:00:00"
+  },
+  {
+   "id": "#ORD-106",
+   "customer": "Leon Marchetti",
+   "product": "Logitech MX Master 3S",
+   "price": 99.99,
+   "status": "Processing",
+   "channel": "Paid Ads",
+   "created_at": "2026-08-11 12:00:00"
+  },
+  {
+   "id": "#ORD-107",
+   "customer": "Anika Brennan",
+   "product": "Sony WH-1000XM5 Headphones",
+   "price": 349.99,
+   "status": "Processing",
+   "channel": "Referral",
+   "created_at": "2026-09-02 12:00:00"
+  },
+  {
+   "id": "#ORD-108",
+   "customer": "Layla Hassan",
+   "product": "iPhone 16 Pro",
+   "price": 1199.0,
+   "status": "Delivered",
+   "channel": "Direct",
+   "created_at": "2026-09-10 12:00:00"
+  }
+ ]
+}
